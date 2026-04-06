@@ -1,0 +1,19 @@
+<ion-content class="ion-padding">
+  <div class="contenedor-ajustado">
+    <ion-list lines="none">
+      <ion-item>
+        <ion-select 
+          label="Figura Geométrica" placeholder="Escoja una figura geométrica"
+          [(ngModel)]="figuraElegida" interface="alert">
+
+          <ion-select-option value="circulo">Círculo</ion-select-option>
+          <ion-select-option value="triangulo">Triángulo</ion-select-option>
+        </ion-select>
+      </ion-item>
+    </ion-list>
+
+    <app-circulo *ngIf="figuraElegida === 'circulo'"></app-circulo>
+    <app-triangulo *ngIf="figuraElegida === 'triangulo'"></app-triangulo>
+  
+  </div>
+ </ion-content>
